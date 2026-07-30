@@ -10,7 +10,11 @@
   <strong>Open-source scientific digital twins and reproducible research baselines — built with <a href="https://vicena.ai">Vicena</a>.</strong>
 </p>
 
-Vicena Labs develops inspectable, reusable scientific software that helps researchers begin from a verified baseline instead of an empty project. Each repository combines domain models, executable examples, scientific validation rules, provenance, contribution contracts, and instructions that allow Vicena and other research agents to work with the project responsibly.
+Vicena is building a **cloud laboratory for end-to-end R&D**: one workspace where researchers can search papers and patents, develop ideas, build computational models, design experiments, analyze experimental results, and preserve the complete project record in one continuous workflow.
+
+Instead of assembling separate subscriptions, payment agreements, file stores, notebooks, and scientific services for every project, Vicena integrates research software and external scientific providers behind a common workspace. The goal is a low-barrier, pay-for-what-you-use environment where the tools, compute, and services needed for the next research step become available when they are relevant.
+
+Vicena Labs publishes open-source digital twins and reproducible research baselines created with this approach. They help researchers begin from a verified, extensible foundation rather than an empty project. Each repository combines domain models, executable examples, validation rules, provenance, contribution contracts, and agent instructions so both people and scientific AI systems can work with it responsibly.
 
 ## Open scientific digital twins
 
