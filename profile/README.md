@@ -16,13 +16,6 @@ Instead of assembling separate subscriptions, payment agreements, file stores, n
 
 Vicena Labs publishes open-source digital twins and reproducible research baselines created with this approach. They help researchers begin from a verified, extensible foundation rather than an empty project. Each repository combines domain models, executable examples, validation rules, provenance, contribution contracts, and agent instructions so both people and scientific AI systems can work with it responsibly.
 
-## Open scientific digital twins
-
-| Project | Domain | Capabilities |
-| --- | --- | --- |
-| [Battery Research Twin](https://github.com/vicena-labs/battery-research-twin) | Batteries and electrochemistry | PyBaMM SPM/SPMe/DFN models, thermal simulation, validation, parameter provenance, degradation and BMS extension interfaces |
-| [Fluorescence Imaging Digital Twin](https://github.com/vicena-labs/fluorescence-imaging-digital-twin) | Optical and fluorescence imaging | Image datasets, optical filters, illumination, sensors, electronics, calibration, and hardware optimization |
-
 ## What makes a Vicena Labs repository different?
 
 - **Reproducible:** versioned configuration, runnable examples, tests, and portable results.
